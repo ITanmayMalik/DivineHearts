@@ -1,5 +1,5 @@
-@font-face{font-family:'Nunito Variable';font-style:normal;font-weight:200 1000;font-display:swap;src:url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2')}
-@font-face{font-family:'Fraunces Variable';font-style:normal;font-weight:100 900;font-display:swap;src:url('@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Nunito Variable';font-style:normal;font-weight:200 1000;font-display:optional;src:url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Fraunces Variable';font-style:normal;font-weight:100 900;font-display:optional;src:url('@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2') format('woff2')}
 @font-face{font-family:'Nunito Fallback';src:local('Arial');size-adjust:101%;ascent-override:100%;descent-override:35%;line-gap-override:0%}
 @font-face{font-family:'Fraunces Fallback';src:local('Georgia');size-adjust:105%;ascent-override:93%;descent-override:24%;line-gap-override:0%}
 :root{--navy:#1f3a5f;--red:#c8463a;--gold:#f4b942;--cream:#fffaf0}
