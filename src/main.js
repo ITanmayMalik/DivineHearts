@@ -12,5 +12,5 @@ document.getElementById('tour-form').addEventListener('submit', (e) => {
     ``,
     f.get('message'),
   ].join('\r\n')
-  location.href = `mailto:rekha.divay@gmail.com?subject=${encodeURIComponent('Tour request')}&body=${encodeURIComponent(body)}`
+  location.href = `mailto:rekha.divinehearts@gmail.com?subject=${encodeURIComponent('Tour request')}&body=${encodeURIComponent(body)}`
 })

@@ -50,6 +50,14 @@ h1{font-size:clamp(3.5rem,11vw,6.5rem);margin:14px 0}
 .card h2{font-size:1.4rem;padding-bottom:14px;margin-bottom:14px;border-bottom:2px dashed var(--c)}
 .card li{position:relative;padding-left:20px;margin-bottom:8px}
 .card li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.activities{padding-bottom:56px}
+.activities h2{font-size:2rem}
+.activities .intro{margin:8px 0 22px;max-width:60ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.tiles article{background:#fff;border:2px solid #1f3a5f1f;border-top:6px solid var(--gold);border-radius:14px;padding:18px 20px}
+.tiles article:nth-child(2){border-top-color:#4e9a68}.tiles article:nth-child(3){border-top-color:#2f6ea8}.tiles article:nth-child(4){border-top-color:var(--red)}
+.tiles .wide{grid-column:1/-1;border-top-color:#7b63b8}
+.tiles h3{font-size:1.15rem;margin-bottom:6px;line-height:1.25}
 .funding{background:var(--gold);border-radius:18px;padding:30px;margin-bottom:56px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;text-align:center}
 .tour{background:#ad362b;color:#fff;padding:56px 0}
 .tour-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
