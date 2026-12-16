@@ -180,13 +180,20 @@
             <dd>Monday to Friday, 7:00 AM – 6:00 PM</dd>
           </dl>
         </div>
-        <form id="tour-form">
-          <label>Your name<input name="parent" autocomplete="name" required></label>
-          <label>Child's age<input name="age" placeholder="e.g. 2 years"></label>
-          <label>Preferred start date<input name="start" type="date"></label>
+        <form id="tour-form" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="6cb14dd8-1789-482d-8179-dfc05ee7439e">
+          <input type="hidden" name="subject" value="Tour request from divinehearts.ca">
+          <input type="hidden" name="from_name" value="Divine Hearts website">
+          <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>Child's age<input name="child_age" placeholder="e.g. 2 years"></label>
+          <label>Preferred start date<input name="start_date" type="date"></label>
           <label>Message<textarea name="message" rows="3"></textarea></label>
-          <button class="btn" type="submit">Write tour request email</button>
-          <p class="hint">This opens your email app with the message filled in. Nothing is sent until you press send.</p>
+          <button class="btn" type="submit">Send tour request</button>
+          <p class="hint">We only use your details to reply to you.</p>
+          <p id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
